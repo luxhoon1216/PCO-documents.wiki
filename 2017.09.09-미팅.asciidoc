@@ -1,4 +1,10 @@
 1. 콘텐츠
+  1. 컨셉 - 중세판타지
+  2. 기사, 마법사, 궁수
+  3. 전투방식: MMORPG
+     - 실시간전투
+     - 
+  4. 
 2. 개발환경
   1. UI
      - Mobile
@@ -8,4 +14,6 @@
             - Android (ARCore)
   2. Cloud
      - Google Cloud
-  3. 
+3. 개발일정
+  - POC
+    - 
