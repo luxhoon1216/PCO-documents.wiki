@@ -11,7 +11,7 @@
         - IOS (ARKit)
         - Android (ARCore)
   2. Server
-      - Java
+      - Java - Netty (NIO)
       - AWS
       - 서버 역할
         - 유저 정보 저장: 레벨/경험치 관리, 공격력, 방어력, 체력, 마력, 스킬, 돈
